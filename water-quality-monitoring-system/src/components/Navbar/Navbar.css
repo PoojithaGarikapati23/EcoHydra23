@@ -1,0 +1,92 @@
+/* Add this to the BOTTOM of src/components/Navbar/Navbar.css */
+
+/* --- Theme Toggle Button --- */
+.theme-toggle-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(77, 208, 225, 0.1);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #80cbc4;
+}
+.theme-toggle-btn:hover {
+  background: #4dd0e1;
+  color: #fff;
+  border-color: #4dd0e1;
+}
+
+/* --- Search Sidebar (Slides in from right) --- */
+.search-sidebar {
+  position: fixed;
+  top: 0;
+  right: -400px;
+  width: 350px;
+  height: 100vh;
+  background: rgba(6, 20, 22, 0.98);
+  backdrop-filter: blur(14px);
+  border-left: 1px solid rgba(77, 208, 225, 0.08);
+  transition: right 0.4s ease-in-out;
+  z-index: 9999;
+  padding: 25px;
+  box-shadow: -5px 0 20px rgba(0,0,0,0.5);
+}
+.search-sidebar.open {
+  right: 0;
+}
+
+.search-sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  border-bottom: 1px solid rgba(77, 208, 225, 0.08);
+  padding-bottom: 15px;
+}
+.search-sidebar-header h3 {
+  margin: 0;
+  color: #e8f0f0;
+  font-size: 1.2rem;
+}
+.close-search-btn {
+  background: transparent;
+  border: none;
+  color: #5a7e7e;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.close-search-btn:hover {
+  color: #4dd0e1;
+  transform: rotate(90deg);
+}
+
+.search-sidebar-input {
+  width: 100%;
+  padding: 12px 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(77, 208, 225, 0.1);
+  border-radius: 12px;
+  color: #e8f0f0;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+.search-sidebar-input:focus {
+  border-color: #4dd0e1;
+}
+
+.search-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.6);
+  z-index: 9998;
+}

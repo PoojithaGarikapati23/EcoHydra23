@@ -1,0 +1,240 @@
+/* src/pages/Admin/ManageAlerts.css */
+
+.manage-alerts-content {
+  padding: 20px 0;
+  color: #fff;
+}
+
+/* Header */
+.ma-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+.ma-header-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.ma-icon-box {
+  font-size: 2rem;
+  background: #0a2a25;
+  padding: 10px;
+  border-radius: 12px;
+}
+.ma-header-left h3 {
+  margin: 0 0 3px 0;
+  font-size: 1.2rem;
+  color: #fff;
+}
+.ma-header-left p {
+  margin: 0;
+  color: #80cbc4;
+  font-size: 0.9rem;
+}
+.ma-add-btn {
+  padding: 8px 20px;
+  background: #0a2a25;
+  border: 1px solid #1a3a35;
+  border-radius: 8px;
+  color: #80cbc4;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.ma-add-btn:hover {
+  border-color: #00bfa5;
+  color: #00bfa5;
+}
+
+/* 🟢 Create Alert Form */
+.ma-create-container {
+  background: #0a2a25;
+  border: 1px solid #1a3a35;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+.ma-form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.ma-form-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ma-form-icon {
+  font-size: 1.5rem;
+}
+.ma-form-title h4 {
+  margin: 0;
+  color: #fff;
+}
+.ma-cancel-btn {
+  background: transparent;
+  border: 1px solid #1a3a35;
+  padding: 4px 12px;
+  border-radius: 6px;
+  color: #80cbc4;
+  cursor: pointer;
+}
+.ma-cancel-btn:hover {
+  border-color: #ff5252;
+  color: #ff5252;
+}
+
+.ma-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+.ma-form-group {
+  flex: 1;
+}
+.ma-form-group input,
+.ma-form-group select,
+.ma-form-group textarea {
+  width: 100%;
+  padding: 10px 15px;
+  background: #031714;
+  border: 1px solid #1a3a35;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+  font-family: inherit;
+}
+.ma-form-group input:focus,
+.ma-form-group select:focus,
+.ma-form-group textarea:focus {
+  border-color: #00bfa5;
+}
+.ma-form-group textarea {
+  resize: vertical;
+}
+.ma-form-actions {
+  margin-top: 15px;
+}
+.ma-send-btn {
+  padding: 10px 30px;
+  background: #00bfa5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.ma-send-btn:hover {
+  background: #009688;
+}
+
+/* 🟢 Alerts List */
+.ma-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.ma-alert-card {
+  background: #0a2a25;
+  border: 1px solid #1a3a35;
+  border-radius: 12px;
+  padding: 20px;
+  transition: 0.3s;
+}
+.ma-alert-card:hover {
+  border-color: #2a5a50;
+}
+
+.ma-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+.ma-alert-title {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #fff;
+}
+.ma-delete-btn {
+  background: transparent;
+  border: none;
+  color: #4a7872;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.ma-delete-btn:hover {
+  color: #ff5252;
+  transform: scale(1.1);
+}
+
+.ma-card-meta {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.ma-severity {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.ma-severity.critical { background: rgba(244, 67, 54, 0.2); color: #ff5252; }
+.ma-severity.high { background: rgba(255, 152, 0, 0.2); color: #ffb300; }
+.ma-severity.medium { background: rgba(255, 193, 7, 0.2); color: #ffd54f; }
+.ma-severity.low { background: rgba(76, 175, 80, 0.2); color: #4caf50; }
+
+.ma-category {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: rgba(0, 188, 212, 0.15);
+  color: #00bcd4;
+}
+.ma-delivery {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: rgba(0, 191, 165, 0.15);
+  color: #00bfa5;
+}
+
+.ma-alert-desc {
+  color: #80cbc4;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.ma-alert-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #4a7872;
+  font-size: 0.85rem;
+}
+.ma-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ma-form-row {
+    grid-template-columns: 1fr;
+  }
+  .ma-card-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

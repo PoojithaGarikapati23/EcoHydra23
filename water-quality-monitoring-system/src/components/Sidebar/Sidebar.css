@@ -1,0 +1,105 @@
+.sidebar {
+  width: 220px;
+  background: rgba(6, 20, 22, 0.7);
+  backdrop-filter: blur(12px);
+  border-right: 1px solid rgba(64, 224, 208, 0.08);
+  padding: 1.5rem 0.8rem;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0 0.5rem 1rem 0.5rem;
+  border-bottom: 1px solid rgba(64, 224, 208, 0.08);
+  margin-bottom: 0.8rem;
+}
+
+.sidebar-env-icon {
+  color: #6fcf97;
+  font-size: 1rem;
+}
+
+.sidebar-env-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #8ab4b4;
+  letter-spacing: 0.5px;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  flex: 1;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #7a9e9e;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+  font-weight: 400;
+  border-left: 3px solid transparent;
+}
+
+.nav-link:hover {
+  background: rgba(64, 224, 208, 0.06);
+  color: #b0e0e0;
+}
+
+.nav-link.active {
+  color: #b0f0f0;
+  background: rgba(64, 224, 208, 0.12);
+  border-left-color: #3dd0d0;
+  font-weight: 600;
+}
+
+.nav-icon {
+  font-size: 1.1rem;
+  width: 1.4rem;
+  text-align: center;
+}
+
+.nav-label {
+  flex: 1;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(64, 224, 208, 0.08);
+}
+
+.recharge-pit-card {
+  background: rgba(64, 224, 208, 0.06);
+  border-radius: 14px;
+  padding: 0.8rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.7rem;
+  color: #6a9e9e;
+  border: 1px solid rgba(64, 224, 208, 0.06);
+}
+
+.recharge-icon {
+  color: #5ab0b0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+}

@@ -1,0 +1,317 @@
+/* src/pages/Feedback/Feedback.css */
+
+/* Dark Theme Override */
+.feedback-dark-theme .main-content {
+  background-color: #031714 !important;
+}
+
+.feedback-page {
+  padding: 20px 30px;
+  color: #fff;
+}
+
+/* Header */
+.feedback-header {
+  margin-bottom: 25px;
+}
+.feedback-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.feedback-logo {
+  font-size: 2rem;
+  background: #0a2a25;
+  padding: 10px;
+  border-radius: 12px;
+}
+.feedback-title h1 {
+  font-size: 1.5rem;
+  margin: 0;
+  color: #fff;
+}
+.feedback-title p {
+  color: #80cbc4;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Feedback Layout (Split Screen) */
+.feedback-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+/* --- LEFT: FORM --- */
+.feedback-form-container {
+  background: #0a2a25;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #1a3a35;
+}
+.feedback-form-container h3 {
+  color: #fff;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.feedback-form .form-group-fb {
+  margin-bottom: 18px;
+}
+.feedback-form label {
+  display: block;
+  color: #80cbc4;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+.feedback-form select,
+.feedback-form input,
+.feedback-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  background: #031714;
+  border: 1px solid #1a3a35;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+  font-family: inherit;
+}
+.feedback-form select:focus,
+.feedback-form input:focus,
+.feedback-form textarea:focus {
+  border-color: #00bfa5;
+}
+.feedback-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Rating Stars */
+.rating-group {
+  margin-bottom: 25px;
+}
+.stars-container {
+  display: flex;
+  gap: 5px;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+.star {
+  color: #4a7872;
+  transition: 0.2s;
+}
+.star.active {
+  color: #ffb300;
+}
+.star:hover {
+  transform: scale(1.1);
+}
+
+/* Submit Button */
+.submit-feedback-btn {
+  width: 100%;
+  padding: 14px;
+  background: #00bfa5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.submit-feedback-btn:hover {
+  background: #009688;
+  transform: translateY(-2px);
+}
+
+/* --- RIGHT: HISTORY --- */
+.feedback-history-container {
+  background: #0a2a25;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #1a3a35;
+}
+.feedback-history-container h3 {
+  color: #fff;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.feedback-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Individual Feedback Card */
+.feedback-card {
+  background: #031714;
+  border: 1px solid #1a3a35;
+  border-radius: 10px;
+  padding: 18px;
+  transition: 0.3s;
+}
+.feedback-card:hover {
+  border-color: #2a5a50;
+}
+
+.fb-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.fb-category {
+  font-size: 0.75rem;
+  color: #00bfa5;
+  background: rgba(0, 191, 165, 0.1);
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+/* 🟢 FIXED: Status + Delete side by side */
+.fb-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fb-status {
+  font-size: 0.7rem;
+  padding: 3px 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.fb-status.reviewed {
+  background: rgba(0, 191, 165, 0.2);
+  color: #00bfa5;
+}
+.fb-status.in-progress {
+  background: rgba(255, 193, 7, 0.2);
+  color: #ffb300;
+}
+
+.fb-subject {
+  margin: 0 0 5px 0;
+  font-size: 1rem;
+  color: #fff;
+}
+.fb-message {
+  margin: 0 0 10px 0;
+  color: #80cbc4;
+  font-size: 0.9rem;
+}
+
+.fb-stars {
+  display: flex;
+  gap: 3px;
+}
+.star-small {
+  color: #4a7872;
+  font-size: 1rem;
+}
+.star-small.active {
+  color: #ffb300;
+}
+
+/* 🟢 FIXED: Delete button next to status */
+.fb-delete-btn {
+  background: transparent;
+  border: none;
+  color: #4a7872;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  padding: 0;
+  line-height: 1;
+}
+.fb-delete-btn:hover {
+  color: #ff5252;
+  transform: scale(1.1);
+}
+
+/* Empty State */
+.no-feedback-msg {
+  text-align: center;
+  color: #4a7872;
+  padding: 40px 0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .feedback-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 🟢 ADD THIS TO THE BOTTOM OF Feedback.css */
+
+/* Upload Boxes */
+.upload-group {
+  margin-bottom: 15px;
+}
+.upload-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  background: #031714;
+  border: 1px dashed #1a3a35;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #80cbc4;
+}
+.upload-box:hover {
+  border-color: #00bfa5;
+  color: #00bfa5;
+}
+.upload-icon {
+  font-size: 1.2rem;
+}
+
+/* 🟢 Progress Timeline */
+.fb-timeline {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin: 10px 0;
+  padding: 10px 0;
+  flex-wrap: wrap;
+}
+.timeline-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.timeline-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #4a7872;
+}
+.timeline-item:first-child .timeline-dot {
+  background: #00bfa5;
+}
+.timeline-item:last-child .timeline-dot {
+  background: #4caf50;
+}
+.timeline-text {
+  font-size: 0.75rem;
+  color: #80cbc4;
+  white-space: nowrap;
+}
+.timeline-line {
+  width: 20px;
+  height: 2px;
+  background: #1a3a35;
+  margin: 0 4px;
+}

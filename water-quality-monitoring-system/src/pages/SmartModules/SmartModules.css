@@ -1,0 +1,233 @@
+/* src/pages/SmartModules/SmartModules.css */
+
+/* Dark Theme Override */
+.smart-dark-theme .main-content {
+  background-color: #031714 !important;
+}
+
+.smart-page {
+  padding: 20px 30px;
+  color: #fff;
+}
+
+/* Header */
+.smart-header {
+  margin-bottom: 25px;
+}
+.smart-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.smart-logo {
+  font-size: 2rem;
+  background: #0a2a25;
+  padding: 10px;
+  border-radius: 12px;
+}
+.smart-title h1 {
+  font-size: 1.5rem;
+  margin: 0;
+  color: #fff;
+}
+.smart-title p {
+  color: #80cbc4;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Top Grid: Module Cards */
+.modules-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.module-card {
+  background: #0a2a25;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #1a3a35;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+.module-card:hover {
+  transform: translateY(-3px);
+  border-color: #00bcd4;
+}
+.module-card.active {
+  border-color: #00bcd4;
+  box-shadow: 0 0 20px rgba(0, 188, 212, 0.1);
+}
+.mod-icon {
+  font-size: 1.8rem;
+  background: rgba(255,255,255,0.05);
+  padding: 10px;
+  border-radius: 8px;
+}
+.mod-content h3 {
+  margin: 0 0 5px 0;
+  font-size: 1rem;
+  color: #fff;
+}
+.mod-content p {
+  margin: 0;
+  color: #80cbc4;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+/* Bottom Analysis Layout */
+.analysis-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+/* Input Container */
+.input-container {
+  background: #0a2a25;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #1a3a35;
+}
+.input-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+.input-icon {
+  font-size: 1.5rem;
+}
+.input-header h2 {
+  font-size: 1.2rem;
+  margin: 0;
+  color: #fff;
+}
+.smart-form .form-group {
+  margin-bottom: 15px;
+}
+.smart-form label {
+  display: block;
+  margin-bottom: 6px;
+  color: #80cbc4;
+  font-size: 0.9rem;
+}
+.smart-form input {
+  width: 100%;
+  padding: 12px 15px;
+  background: #031714;
+  border: 1px solid #1a3a35;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+.smart-form input:focus {
+  border-color: #00bcd4;
+}
+.run-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px;
+  background: #00bfa5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.run-btn:hover {
+  background: #009688;
+  transform: translateY(-2px);
+}
+
+/* Result Container */
+.result-container {
+  background: #0a2a25;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #1a3a35;
+  min-height: 400px;
+}
+.result-placeholder {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  color: #80cbc4;
+}
+.placeholder-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+/* Result Card */
+.result-alert {
+  background: rgba(0, 191, 165, 0.1);
+  border: 1px solid #00bfa5;
+  border-radius: 8px;
+  padding: 15px;
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.alert-icon {
+  font-size: 1.5rem;
+}
+.result-alert h4 {
+  margin: 0 0 5px 0;
+  color: #fff;
+}
+.result-alert p {
+  margin: 0;
+  color: #80cbc4;
+  font-size: 0.9rem;
+}
+
+/* 🟢 NEW: Dropdown styling for AI Chat Assistant */
+.smart-form select {
+  width: 100%;
+  padding: 12px 15px;
+  background: #031714;
+  border: 1px solid #1a3a35;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+  font-family: inherit;
+  appearance: none; /* Removes default OS arrow */
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%2380cbc4%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+  background-repeat: no-repeat;
+  background-position: right 15px top 50%;
+  background-size: 10px auto;
+}
+.smart-form select:focus {
+  border-color: #00bfa5;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .modules-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .analysis-layout {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .modules-grid {
+    grid-template-columns: 1fr;
+  }
+}

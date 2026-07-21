@@ -1,0 +1,332 @@
+/* src/pages/Admin/ManageUsers.css */
+
+.manage-users-content {
+  padding: 20px 0;
+  color: #fff;
+}
+
+/* Header */
+.manage-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.manage-icon-box {
+  font-size: 2rem;
+  background: #0a2a25;
+  padding: 10px;
+  border-radius: 12px;
+}
+.manage-header h3 {
+  margin: 0 0 3px 0;
+  font-size: 1.2rem;
+  color: #fff;
+}
+.manage-header p {
+  margin: 0;
+  color: #80cbc4;
+  font-size: 0.9rem;
+}
+
+/* Search Bar */
+.manage-search-box {
+  display: flex;
+  align-items: center;
+  background: #0a2a25;
+  border: 1px solid #1a3a35;
+  border-radius: 12px;
+  padding: 10px 15px;
+  margin-bottom: 25px;
+}
+.manage-search-box .search-icon {
+  color: #80cbc4;
+  margin-right: 10px;
+  font-size: 1.1rem;
+}
+.manage-search-box input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+}
+.manage-search-box input::placeholder {
+  color: #4a7872;
+}
+
+/* Users List Container */
+.users-list-container {
+  background: #0a2a25;
+  border: 1px solid #1a3a35;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Table Header */
+.users-list-header {
+  display: grid;
+  grid-template-columns: 2fr 3fr 1fr 1fr 1fr 1fr;
+  padding: 12px 20px;
+  background: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid #1a3a35;
+  color: #80cbc4;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* User Row Card */
+.user-row-card {
+  display: grid;
+  grid-template-columns: 2fr 3fr 1fr 1fr 1fr 1fr;
+  padding: 15px 20px;
+  border-bottom: 1px solid #1a3a35;
+  align-items: center;
+  transition: 0.2s;
+}
+.user-row-card:last-child {
+  border-bottom: none;
+}
+.user-row-card:hover {
+  background: rgba(0, 191, 165, 0.05);
+}
+
+/* Columns */
+.col-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+}
+.user-name {
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.col-email {
+  color: #80cbc4;
+  font-size: 0.9rem;
+}
+
+.col-role {
+  display: flex;
+  align-items: center;
+}
+.role-badge {
+  padding: 3px 12px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+.role-badge.user {
+  background: rgba(0, 191, 165, 0.2);
+  color: #00bfa5;
+}
+.role-badge.admin {
+  background: rgba(255, 193, 7, 0.2);
+  color: #ffb300;
+}
+
+/* 🟢 CLICKABLE STATUS BADGE */
+.col-status {
+  display: flex;
+  align-items: center;
+}
+.status-badge {
+  padding: 3px 12px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s;
+}
+.status-badge.active {
+  background: rgba(0, 191, 165, 0.2);
+  color: #00bfa5;
+}
+.status-badge.inactive {
+  background: rgba(255, 82, 82, 0.2);
+  color: #ff5252;
+}
+.status-badge:hover {
+  transform: scale(1.05);
+}
+
+.col-joined {
+  color: #80cbc4;
+  font-size: 0.85rem;
+}
+
+/* ACTIONS COLUMN (Edit & Delete) */
+.col-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.action-btn {
+  background: transparent;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.2s;
+  padding: 4px;
+  border-radius: 6px;
+}
+.edit-btn {
+  color: #80cbc4;
+}
+.edit-btn:hover {
+  background: rgba(0, 191, 165, 0.2);
+  color: #00bfa5;
+}
+.delete-btn {
+  color: #ff5252;
+}
+.delete-btn:hover {
+  background: rgba(255, 82, 82, 0.2);
+  color: #ff5252;
+}
+
+/* FLOATING ADD USER BUTTON */
+.fab-add-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  padding: 14px 28px;
+  background: #00bfa5;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0, 191, 165, 0.4);
+  transition: 0.3s;
+  z-index: 100;
+}
+.fab-add-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 25px rgba(0, 191, 165, 0.6);
+}
+
+/* ADD/EDIT MODAL */
+.modal-overlay-admin {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+.modal-content-admin {
+  background: #0a2a25;
+  border: 1px solid #1a3a35;
+  border-radius: 16px;
+  padding: 30px;
+  width: 90%;
+  max-width: 500px;
+  color: #fff;
+}
+.modal-header-admin {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.modal-header-admin h3 {
+  margin: 0;
+  color: #fff;
+}
+.modal-close-btn {
+  background: transparent;
+  border: none;
+  color: #80cbc4;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.modal-close-btn:hover {
+  color: #fff;
+}
+.modal-form-admin .form-group-admin {
+  margin-bottom: 15px;
+}
+.modal-form-admin label {
+  display: block;
+  color: #80cbc4;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+.modal-form-admin input,
+.modal-form-admin select {
+  width: 100%;
+  padding: 10px 15px;
+  background: #031714;
+  border: 1px solid #1a3a35;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+}
+.modal-form-admin input:focus,
+.modal-form-admin select:focus {
+  border-color: #00bfa5;
+}
+.modal-actions-admin {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+.cancel-btn-admin {
+  flex: 1;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid #1a3a35;
+  border-radius: 8px;
+  color: #80cbc4;
+  cursor: pointer;
+}
+.save-btn-admin {
+  flex: 1;
+  padding: 10px;
+  background: #00bfa5;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+.save-btn-admin:hover {
+  background: #009688;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .users-list-header {
+    display: none;
+  }
+  .user-row-card {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 15px;
+    border-bottom: 1px solid #1a3a35;
+  }
+  .col-user {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,43 @@
+/* src/pages/Admin/Analytics.css */
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+  height: calc(100vh - 160px); /* Adjust based on your navbar height */
+}
+
+.analytics-card {
+  background: #0a2a25;
+  border: 1px solid #1a3a35;
+  border-radius: 12px;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chart-wrapper {
+  width: 100%;
+  height: 100%;
+}
+
+/* Specific card tweaks for responsiveness */
+.stacked-chart-card .chart-wrapper { height: 250px; }
+.donut-chart-card .chart-wrapper { height: 250px; }
+.radar-chart-card .chart-wrapper { height: 250px; }
+.ml-chart-card .chart-wrapper { height: 250px; }
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .analytics-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    height: auto;
+    gap: 20px;
+  }
+  .analytics-card {
+    height: 300px;
+  }
+}

@@ -1,0 +1,142 @@
+/* src/pages/Admin/ManageReports.css */
+
+.manage-reports-content {
+  padding: 20px 0;
+  color: #fff;
+}
+
+/* Header */
+.mr-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+.mr-header-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.mr-icon-box {
+  font-size: 2rem;
+  background: #0a2a25;
+  padding: 10px;
+  border-radius: 12px;
+}
+.mr-header-left h3 {
+  margin: 0 0 3px 0;
+  font-size: 1.2rem;
+  color: #fff;
+}
+.mr-header-left p {
+  margin: 0;
+  color: #80cbc4;
+  font-size: 0.9rem;
+}
+
+/* Table */
+.mr-table-wrapper {
+  background: #0a2a25;
+  border: 1px solid #1a3a35;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.mr-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.mr-table thead {
+  background: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid #1a3a35;
+}
+.mr-table th {
+  padding: 15px 20px;
+  text-align: left;
+  color: #80cbc4;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.mr-table td {
+  padding: 15px 20px;
+  border-bottom: 1px solid #1a3a35;
+  color: #fff;
+}
+.mr-table tr:last-child td {
+  border-bottom: none;
+}
+.mr-table tr:hover {
+  background: rgba(0, 191, 165, 0.05);
+}
+
+/* Columns */
+.col-title {
+  width: 50%;
+  font-weight: 500;
+}
+.col-type {
+  width: 15%;
+}
+.col-status {
+  width: 15%;
+}
+.col-period {
+  width: 15%;
+  color: #80cbc4;
+}
+.col-actions {
+  width: 5%;
+  text-align: center;
+}
+
+/* Badges */
+.mr-type-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: rgba(0, 191, 165, 0.15);
+  color: #00bfa5;
+}
+.mr-status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: rgba(0, 188, 212, 0.15);
+  color: #00bcd4;
+}
+
+/* Delete Button */
+.mr-delete-btn {
+  background: transparent;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: #4a7872;
+  transition: 0.2s;
+}
+.mr-delete-btn:hover {
+  color: #ff5252;
+  transform: scale(1.1);
+}
+
+/* Empty State */
+.mr-empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #4a7872;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mr-table th,
+  .mr-table td {
+    padding: 10px 12px;
+    font-size: 0.85rem;
+  }
+  .col-title {
+    width: auto;
+  }
+}

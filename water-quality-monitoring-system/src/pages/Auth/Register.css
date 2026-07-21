@@ -1,0 +1,172 @@
+.register-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  font-family: 'Inter', sans-serif;
+}
+
+.register-card {
+  position: relative;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 40px;
+  padding: 2.5rem 2.5rem 2.5rem;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.register-header .app-icon {
+  position: relative;
+  display: inline-block;
+  font-size: 3.2rem;
+  color: #7ff0e0;
+  filter: drop-shadow(0 0 15px rgba(100, 255, 230, 0.4));
+  margin-bottom: 0.2rem;
+}
+
+.register-header .app-icon .drop-icon {
+  position: absolute;
+  font-size: 1.4rem;
+  color: #b8fff0;
+  top: -6px;
+  right: -18px;
+  animation: dropPulse 2s ease-in-out infinite;
+}
+
+.register-header h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;
+  margin-top: 0.4rem;
+  background: linear-gradient(135deg, #e0faff, #a0f0e0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.register-header .subtitle {
+  color: rgba(220, 255, 245, 0.6);
+  font-size: 0.9rem;
+  font-weight: 400;
+  margin-top: 0.2rem;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.register-form .input-group {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 60px;
+  padding: 0.2rem 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.25s ease;
+}
+
+.register-form .input-group:focus-within {
+  border-color: rgba(100, 255, 230, 0.5);
+  box-shadow: 0 0 0 4px rgba(100, 255, 230, 0.12);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.register-form .input-group i {
+  color: rgba(180, 240, 230, 0.7);
+  font-size: 1rem;
+  margin-right: 0.8rem;
+  width: 20px;
+  text-align: center;
+}
+
+.register-form .input-group input {
+  width: 100%;
+  padding: 0.8rem 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.register-form .input-group input::placeholder {
+  color: rgba(200, 235, 225, 0.4);
+}
+
+.register-btn {
+  background: linear-gradient(145deg, #28b8a0, #1a8f7a);
+  border: none;
+  border-radius: 60px;
+  padding: 0.9rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  transition: all 0.25s ease;
+  box-shadow: 0 8px 25px rgba(30, 180, 150, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 0.5rem;
+}
+
+.register-btn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 35px rgba(30, 180, 150, 0.45);
+}
+
+.login-link {
+  text-align: center;
+  color: rgba(220, 255, 245, 0.6);
+  font-size: 0.9rem;
+}
+
+.login-link a {
+  color: #9ef0e0;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.login-link a:hover {
+  color: #c8fff0;
+}
+
+.register-form .admin-link {
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.register-form .admin-link a {
+  color: rgba(180, 230, 220, 0.5);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: color 0.2s;
+}
+
+.register-form .admin-link a:hover {
+  color: rgba(200, 255, 240, 0.8);
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    padding: 1.8rem 1.5rem;
+    max-width: 95%;
+  }
+}

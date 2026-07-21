@@ -1,0 +1,415 @@
+/* src/pages/Notifications/Notifications.css */
+
+/* Dark Theme Override */
+.notifications-dark-theme .main-content {
+  background-color: #031714 !important;
+}
+
+.notifications-page {
+  padding: 20px 30px;
+  color: #fff;
+}
+
+/* Header */
+.notifications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.notif-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.notif-logo {
+  font-size: 2rem;
+  background: #0a2a25;
+  padding: 10px 12px;
+  border-radius: 12px;
+}
+.notif-title h1 {
+  font-size: 1.5rem;
+  margin: 0;
+  color: #fff;
+}
+.notif-title p {
+  color: #80cbc4;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.mark-all-btn {
+  background: #0a2a25;
+  color: #00bfa5;
+  border: 1px solid #00bfa5;
+  padding: 8px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.mark-all-btn:hover:not(:disabled) {
+  background: #00bfa5;
+  color: #fff;
+}
+.mark-all-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Filter Pills */
+.filter-pills-notif {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+.pill-notif {
+  background: #0a2a25;
+  color: #80cbc4;
+  border: 1px solid #1a3a35;
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: 0.3s;
+}
+.pill-notif:hover {
+  border-color: #00bcd4;
+}
+.pill-notif.active {
+  background: #00bcd4;
+  color: #fff;
+  border-color: #00bcd4;
+}
+
+/* Alerts List */
+.alerts-list-notif {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Individual Alert Card */
+.alert-card {
+  background: #0a2a25;
+  border: 1px solid #1a3a35;
+  border-radius: 12px;
+  padding: 20px 25px;
+  position: relative;
+  transition: 0.3s;
+}
+.alert-card:hover {
+  border-color: #2a5a50;
+}
+
+/* Delete Button */
+.alert-delete-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  color: #4a7872;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.alert-delete-btn:hover {
+  color: #ff5252;
+  transform: scale(1.1);
+}
+
+/* Alert Content Layout */
+.alert-content {
+  display: flex;
+  gap: 15px;
+  padding-right: 40px; /* Space for delete button */
+}
+
+/* Icon Styling */
+.alert-icon-wrapper {
+  flex-shrink: 0;
+}
+.alert-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+}
+.alert-icon.warning {
+  background: rgba(255, 193, 7, 0.15);
+  color: #ffb300;
+}
+.alert-icon.critical {
+  background: rgba(244, 67, 54, 0.15);
+  color: #ff5252;
+}
+
+/* Text Content */
+.alert-text {
+  flex: 1;
+}
+.alert-title {
+  font-size: 1.1rem;
+  margin: 0 0 5px 0;
+  color: #fff;
+}
+.alert-desc {
+  color: #80cbc4;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+/* Meta Tags (Level, Category, Time) */
+.alert-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.level-tag {
+  padding: 3px 12px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.level-tag.high {
+  background: rgba(255, 152, 0, 0.2);
+  color: #ffb300;
+}
+.level-tag.medium {
+  background: rgba(255, 193, 7, 0.2);
+  color: #ffd54f;
+}
+.level-tag.critical {
+  background: rgba(244, 67, 54, 0.2);
+  color: #ff5252;
+}
+.category-tag {
+  padding: 3px 12px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: rgba(0, 188, 212, 0.15);
+  color: #00bcd4;
+}
+.alert-time {
+  color: #4a7872;
+  font-size: 0.75rem;
+  margin-left: auto;
+}
+.unread-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #00bfa5;
+  display: inline-block;
+}
+
+/* Empty State */
+.no-alerts-msg {
+  text-align: center;
+  padding: 60px 0;
+  color: #4a7872;
+}
+.no-alerts-msg span {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .alert-content {
+    flex-direction: column;
+    padding-right: 30px;
+  }
+  .alert-delete-btn {
+    top: 15px;
+    right: 15px;
+  }
+  .alert-meta {
+    gap: 8px;
+  }
+  .alert-time {
+    margin-left: 0;
+  }
+}
+
+/* 🟢 ADD THIS TO THE BOTTOM OF Notifications.css */
+
+/* Settings Button */
+.settings-btn {
+  background: transparent;
+  border: 1px solid #1a3a35;
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: #80cbc4;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.settings-btn:hover {
+  border-color: #00bfa5;
+  color: #00bfa5;
+}
+
+/* Toolbar (Search + Actions) */
+.notif-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+.notif-search-box {
+  display: flex;
+  align-items: center;
+  background: #0a2a25;
+  border: 1px solid #1a3a35;
+  border-radius: 12px;
+  padding: 6px 12px;
+  flex: 1;
+  min-width: 200px;
+}
+.notif-search-box .search-icon {
+  color: #80cbc4;
+  margin-right: 10px;
+}
+.notif-search-box input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #fff;
+  padding: 6px 0;
+  outline: none;
+  font-size: 0.95rem;
+}
+.notif-search-box input::placeholder {
+  color: #4a7872;
+}
+.toolbar-actions {
+  display: flex;
+  gap: 10px;
+}
+.toolbar-btn {
+  padding: 8px 16px;
+  background: #0a2a25;
+  border: 1px solid #1a3a35;
+  border-radius: 8px;
+  color: #80cbc4;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.toolbar-btn:hover:not(:disabled) {
+  border-color: #00bfa5;
+  color: #00bfa5;
+}
+.toolbar-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.toolbar-btn.delete-all-btn:hover:not(:disabled) {
+  border-color: #ff5252;
+  color: #ff5252;
+}
+
+/* Checkbox for Selection */
+.alert-checkbox {
+  display: flex;
+  align-items: center;
+  padding-top: 2px;
+}
+.alert-checkbox input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #00bfa5;
+  cursor: pointer;
+}
+
+/* 🟢 Notification Settings Modal */
+.modal-overlay-notif {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+.modal-content-notif {
+  background: #0a2a25;
+  border: 1px solid #1a3a35;
+  border-radius: 16px;
+  padding: 25px;
+  width: 90%;
+  max-width: 450px;
+  color: #fff;
+}
+.modal-header-notif {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.modal-header-notif h3 {
+  margin: 0;
+  color: #fff;
+}
+.modal-close-notif {
+  background: transparent;
+  border: none;
+  color: #80cbc4;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.modal-close-notif:hover {
+  color: #fff;
+}
+.modal-body-notif {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.setting-row-notif {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #80cbc4;
+}
+.setting-row-notif label {
+  cursor: pointer;
+}
+.setting-row-notif input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #00bfa5;
+  cursor: pointer;
+}
+.modal-footer-notif {
+  display: flex;
+  justify-content: flex-end;
+}
+.save-settings-btn {
+  padding: 8px 24px;
+  background: #00bfa5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.save-settings-btn:hover {
+  background: #009688;
+}

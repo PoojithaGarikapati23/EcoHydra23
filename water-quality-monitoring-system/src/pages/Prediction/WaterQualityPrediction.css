@@ -1,0 +1,244 @@
+/* src/pages/Prediction/WaterQualityPrediction.css */
+
+.prediction-page .page-header {
+  margin-bottom: 25px;
+}
+.prediction-page .page-header h1 {
+  font-size: 1.8rem;
+  color: #fff;
+}
+.prediction-page .page-header p {
+  color: #80cbc4;
+}
+
+.prediction-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+/* --- Prediction Form --- */
+.prediction-form-container {
+  background: #0a2a25;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #1a3a35;
+}
+.prediction-form-container h3 {
+  color: #fff;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #1a3a35;
+  padding-bottom: 10px;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+.prediction-form .form-group { margin-bottom: 0; }
+.prediction-form .form-group label {
+  display: block;
+  color: #80cbc4;
+  font-weight: 500;
+  font-size: 0.85rem;
+  margin-bottom: 5px;
+}
+.prediction-form .form-group input {
+  width: 100%;
+  padding: 10px 12px;
+  background: #031714;
+  border: 1px solid #1a3a35;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+}
+.prediction-form .form-group input:focus {
+  border-color: #00bfa5;
+}
+.predict-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: #00bfa5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.predict-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 191, 165, 0.4);
+}
+
+/* --- Prediction Result (Full) --- */
+.prediction-result-container {
+  background: #0a2a25;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #1a3a35;
+}
+.result-placeholder {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  color: #80cbc4;
+}
+.result-placeholder span { font-size: 3rem; margin-bottom: 15px; }
+
+.result-card-full h3 {
+  color: #fff;
+  margin: 0;
+}
+.result-time { color: #4a7872; font-size: 0.8rem; margin: 3px 0 0 0; }
+.result-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+.pdf-btn {
+  padding: 6px 16px;
+  background: transparent;
+  border: 1px solid #1a3a35;
+  border-radius: 6px;
+  color: #80cbc4;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.pdf-btn:hover {
+  border-color: #00bfa5;
+  color: #00bfa5;
+}
+
+/* WQI Box */
+.result-wqi-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #031714;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.wqi-big { font-size: 3rem; font-weight: 700; color: #fff; display: block; line-height: 1; }
+.wqi-label { color: #80cbc4; font-size: 0.9rem; }
+.wqi-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+}
+.status-badge-pred {
+  padding: 4px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.status-badge-pred.safe { background: rgba(0, 191, 165, 0.2); color: #00bfa5; }
+.status-badge-pred.moderate { background: rgba(255, 193, 7, 0.2); color: #ffb300; }
+.status-badge-pred.unsafe { background: rgba(255, 82, 82, 0.2); color: #ff5252; }
+.risk-badge { color: #80cbc4; font-size: 0.85rem; }
+.conf-badge { color: #80cbc4; font-size: 0.85rem; }
+
+/* Suitability */
+.suitability-box {
+  background: #031714;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.suitability-box h4 { color: #80cbc4; margin: 0 0 10px 0; font-size: 0.9rem; }
+.suitability-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.suit-item { color: #fff; display: flex; align-items: center; gap: 5px; font-size: 0.95rem; }
+
+/* Recommendation */
+.recommendation-box {
+  background: #031714;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.recommendation-box h4 { color: #80cbc4; margin: 0 0 5px 0; font-size: 0.9rem; }
+.recommendation-box p { color: #fff; margin: 0; font-size: 0.95rem; line-height: 1.5; }
+
+/* Validation */
+.validation-box {
+  background: rgba(255, 82, 82, 0.1);
+  border: 1px solid rgba(255, 82, 82, 0.3);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.validation-box h4 { color: #ff5252; margin: 0 0 10px 0; font-size: 0.9rem; }
+.validation-item { color: #ff8a80; font-size: 0.9rem; padding: 3px 0; }
+
+/* Parameter Table */
+.param-table-box {
+  background: #031714;
+  padding: 15px;
+  border-radius: 10px;
+}
+.param-table-box h4 { color: #80cbc4; margin: 0 0 10px 0; font-size: 0.9rem; }
+.param-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.param-table th {
+  text-align: left;
+  color: #80cbc4;
+  font-size: 0.8rem;
+  padding: 8px 5px;
+  border-bottom: 1px solid #1a3a35;
+}
+.param-table td {
+  padding: 8px 5px;
+  color: #fff;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #1a3a35;
+}
+.param-table tr:last-child td { border-bottom: none; }
+.param-status {
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.param-status.normal { background: rgba(0, 191, 165, 0.2); color: #00bfa5; }
+.param-status.high { background: rgba(255, 82, 82, 0.2); color: #ff5252; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .prediction-layout { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+}
+
+/* Add this to the bottom of src/pages/Prediction/WaterQualityPrediction.css */
+
+/* 🟢 Pie Chart Section */
+.chart-section-box {
+  background: #031714;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.chart-section-box h4 {
+  color: #80cbc4;
+  margin: 0 0 10px 0;
+  font-size: 0.9rem;
+}
+.pie-chart-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

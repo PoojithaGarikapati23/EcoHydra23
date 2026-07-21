@@ -1,0 +1,461 @@
+/* src/styles/dashboard.css */
+
+/* --- Dashboard Main Layout --- */
+.dashboard-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: #031714; /* Dark Teal Background */
+  overflow: hidden;
+}
+
+/* --- Sidebar --- */
+.sidebar {
+  width: 260px;
+  background: #0a2a25;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  overflow-y: auto;
+  flex-shrink: 0;
+  border-right: 1px solid #1a3a35;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 20px 25px 20px;
+  border-bottom: 1px solid #1a3a35;
+  margin-bottom: 20px;
+}
+
+.sidebar-logo h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0 15px;
+  flex: 1;
+}
+
+.sidebar-menu li {
+  margin-bottom: 5px;
+}
+
+.sidebar-menu li a {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 15px;
+  color: #80cbc4;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.sidebar-menu li a:hover, 
+.sidebar-menu li a.active {
+  background: rgba(0, 191, 165, 0.1);
+  color: #ffffff;
+  transform: translateX(5px);
+}
+
+.sidebar-menu li a .icon {
+  font-size: 1.2rem;
+  width: 25px;
+  text-align: center;
+}
+
+.sidebar-footer {
+  padding: 20px;
+  border-top: 1px solid #1a3a35;
+}
+
+.sidebar-footer a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ff8a80;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* --- Main Content Area --- */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: #031714; /* Dark Teal Background */
+}
+
+/* --- Navbar --- */
+.navbar-dash {
+  height: 70px;
+  background: #0a2a25;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  border-bottom: 1px solid #1a3a35;
+  flex-shrink: 0;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-icon-btn {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+  color: #80cbc4;
+  position: relative;
+  transition: 0.3s;
+}
+.nav-icon-btn:hover {
+  color: #fff;
+}
+
+.badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #ff5252;
+  color: white;
+  font-size: 0.7rem;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 🟢 Profile Icon Box (Generic user icon) */
+.profile-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+.profile-icon-box {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #0a2a25;
+  border: 2px solid #00bfa5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: #fff;
+  transition: 0.3s;
+}
+.profile-icon-box:hover {
+  background: #00bfa5;
+}
+
+/* --- Dashboard Content --- */
+.content-area {
+  padding: 25px 30px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.welcome-banner {
+  margin-bottom: 25px;
+}
+
+.welcome-banner h1 {
+  font-size: 1.8rem;
+  color: #ffffff;
+}
+
+.welcome-banner p {
+  color: #80cbc4;
+  font-size: 1rem;
+}
+
+/* --- Top Cards (WQI, Weather, AQI, Groundwater) --- */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  background: #0a2a25;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #1a3a35;
+}
+
+.stat-card .stat-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-top: 5px;
+}
+
+.stat-card .stat-title {
+  color: #80cbc4;
+  font-size: 0.9rem;
+}
+
+/* --- Main Grid (Map + Charts + Alerts) --- */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+}
+
+.dashboard-grid-item {
+  background: #0a2a25;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #1a3a35;
+}
+
+.dashboard-grid-item h3 {
+  color: #ffffff;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  border-bottom: 1px solid #1a3a35;
+  padding-bottom: 10px;
+}
+
+/* Map Placeholder */
+.map-placeholder {
+  background: #031714;
+  height: 250px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #80cbc4;
+  font-weight: 500;
+  border: 1px solid #1a3a35;
+}
+
+/* Chart Wrapper */
+.chart-wrapper-dash {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Alerts List */
+.alerts-list {
+  list-style: none;
+  padding: 0;
+}
+
+.alerts-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid #1a3a35;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #80cbc4;
+}
+
+.alerts-list li .alert-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.alert-red { background: #ff5252; }
+.alert-yellow { background: #ffb300; }
+.alert-green { background: #00bfa5; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 70px;
+    padding: 10px 0;
+  }
+  .sidebar-logo h2, .sidebar-menu li a span:last-child, .sidebar-footer a span {
+    display: none;
+  }
+  .sidebar-menu li a {
+    justify-content: center;
+    padding: 15px;
+  }
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Map Container for Dashboard */
+.map-container-dash {
+  height: 250px;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #1a3a35;
+}
+
+/* ========================================= */
+/* 🟢 NAVBAR SEARCH BAR STYLING 🟢 */
+/* ========================================= */
+
+.nav-search-form {
+  display: flex;
+  align-items: center;
+  background: #031714;
+  border: 1px solid #1a3a35;
+  border-radius: 20px;
+  padding: 0 10px;
+  transition: 0.3s;
+}
+.nav-search-form:focus-within {
+  border-color: #00bfa5;
+}
+.nav-search-input {
+  background: transparent;
+  border: none;
+  color: #80cbc4;
+  padding: 6px 10px;
+  width: 140px;
+  font-size: 0.9rem;
+  outline: none;
+}
+.nav-search-input::placeholder {
+  color: #4a7872;
+}
+.nav-search-btn {
+  background: transparent;
+  border: none;
+  color: #80cbc4;
+  cursor: pointer;
+  padding: 4px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+.nav-search-btn:hover {
+  color: #00bfa5;
+}
+
+/* ========================================= */
+/* 🟢 LIGHT MODE OVERRIDES 🟢 */
+/* ========================================= */
+
+.light-theme .main-content {
+  background-color: #f4f7f6 !important;
+}
+.light-theme .sidebar {
+  background: #ffffff !important;
+  border-right-color: #e0e0e0 !important;
+}
+.light-theme .sidebar-logo h2 {
+  color: #004d40 !important;
+}
+.light-theme .sidebar-menu li a {
+  color: #555 !important;
+}
+.light-theme .sidebar-menu li a:hover,
+.light-theme .sidebar-menu li a.active {
+  background: #e0f2f1 !important;
+  color: #004d40 !important;
+}
+.light-theme .sidebar-footer a {
+  color: #d32f2f !important;
+}
+.light-theme .navbar-dash {
+  background: #ffffff !important;
+  border-bottom-color: #e0e0e0 !important;
+}
+.light-theme .navbar-left {
+  color: #333 !important;
+}
+.light-theme .nav-icon-btn {
+  color: #555 !important;
+}
+.light-theme .badge {
+  background: #ff5252 !important;
+}
+.light-theme .profile-icon-box {
+  background: #f4f7f6 !important;
+  border-color: #004d40 !important;
+  color: #004d40 !important;
+}
+.light-theme .profile-icon-box:hover {
+  background: #e0f2f1 !important;
+}
+.light-theme .welcome-banner h1 {
+  color: #004d40 !important;
+}
+.light-theme .welcome-banner p {
+  color: #777 !important;
+}
+.light-theme .stat-card {
+  background: #ffffff !important;
+  border-color: #e0e0e0 !important;
+}
+.light-theme .stat-card .stat-value {
+  color: #004d40 !important;
+}
+.light-theme .stat-card .stat-title {
+  color: #777 !important;
+}
+.light-theme .dashboard-grid-item {
+  background: #ffffff !important;
+  border-color: #e0e0e0 !important;
+}
+.light-theme .dashboard-grid-item h3 {
+  color: #004d40 !important;
+  border-bottom-color: #f0f0f0 !important;
+}
+.light-theme .map-placeholder {
+  background: #f9f9f9 !important;
+  border-color: #e0e0e0 !important;
+  color: #777 !important;
+}
+.light-theme .alerts-list li {
+  border-bottom-color: #f0f0f0 !important;
+  color: #555 !important;
+}
+.light-theme .nav-search-form {
+  background: #f4f7f6 !important;
+  border-color: #ddd !important;
+}
+.light-theme .nav-search-input {
+  color: #333 !important;
+}
+.light-theme .nav-search-input::placeholder {
+  color: #aaa !important;
+}
+.light-theme .nav-search-btn {
+  color: #555 !important;
+}
+.light-theme .nav-search-btn:hover {
+  color: #00bfa5 !important;
+}
