@@ -1,0 +1,11 @@
+flask
+flask_sqlalchemy
+flask_migrate
+flask_jwt_extended
+flask_cors
+pymysql
+python-dotenv
+requests
+werkzeug
+scikit-learn
+joblib
